@@ -1,0 +1,12 @@
+pessoa\Servico.class
+pessoa\Tosa.class
+pessoa\Pessoa.class
+pessoa\Cliente.class
+pessoa\Animal.class
+pessoa\Banho.class
+pessoa\PetshopSistema.class
+pessoa\Funcionario.class
+pessoa\Cachorro.class
+pessoa\Gato.class
+pessoa\Agendamento.class
+pessoa\JPAUtil.class
